@@ -1,0 +1,169 @@
+/* --- CẤU HÌNH CHUNG --- */
+body {
+    background-color: #f0f0f0; /* Màu nền xám nhẹ cho toàn trang */
+    font-family: Arial, sans-serif;
+}
+
+/* --- 1. TOP HEADER (Thanh đen trên cùng) --- */
+.top-header {
+    background-color: #000;
+    color: white;
+    font-size: 12px;
+    padding: 8px 0;
+}
+
+.top-header a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: color 0.2s;
+}
+
+.top-header a:hover {
+    color: #fed700; /* Hover chuyển màu vàng */
+}
+
+/* --- 2. MAIN NAVBAR (Thanh menu chính màu Vàng) --- */
+.main-navbar {
+    background-color: #fed700 !important; /* Mã màu vàng đặc trưng */
+    padding: 10px 0;
+}
+
+.navbar-brand {
+    color: #000 !important;
+    font-weight: 800; /* Chữ đậm */
+    font-size: 20px;
+    text-transform: uppercase;
+}
+
+/* --- 3. THANH TÌM KIẾM --- */
+.search-form {
+    position: relative;
+}
+
+.search-form input {
+    border-radius: 4px 0 0 4px; /* Bo góc trái */
+    border: none;
+    font-size: 14px;
+}
+
+.search-form button {
+    border-radius: 0 4px 4px 0; /* Bo góc phải */
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 0 15px;
+    transition: background 0.2s;
+}
+
+.search-form button:hover {
+    background-color: #000;
+}
+
+/* --- 4. CÁC NÚT ICON (Giỏ hàng, Login) --- */
+.nav-icon-btn {
+    color: #333 !important;
+    font-weight: 500;
+    font-size: 13px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    background-color: rgba(255, 255, 255, 0.2); /* Nền trắng mờ */
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+}
+
+.nav-icon-btn:hover {
+    background-color: rgba(255, 255, 255, 0.5); /* Đậm hơn khi hover */
+    color: #000 !important;
+}
+
+/* --- 5. THẺ SẢN PHẨM (Card) --- */
+.product-card {
+    border: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    background: white;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-5px); /* Bay lên nhẹ */
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: contain;
+    padding: 20px;
+    transition: transform 0.3s;
+}
+
+.product-card:hover .card-img-top {
+    transform: scale(1.05); /* Phóng to ảnh nhẹ khi hover */
+}
+
+.card-title {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: #333;
+    height: 42px; /* Giới hạn chiều cao 2 dòng */
+    overflow: hidden;
+}
+
+/* --- 6. GIÁ VÀ NÚT BẤM --- */
+.price-tag {
+    color: #d0021b; /* Màu đỏ đậm */
+    font-weight: bold;
+    font-size: 18px;
+    display: block;
+}
+
+.btn-buy-now {
+    background-color: #d0021b;
+    color: white;
+    width: 100%;
+    border: none;
+    padding: 8px;
+    text-transform: uppercase;
+    font-size: 12px;
+}
+
+.btn-buy-now:hover {
+    background-color: #a80014;
+    color: white;
+}
+
+.btn-add-cart {
+    background-color: #288ad6; /* Xanh dương */
+    color: white;
+    width: 100%;
+    border: none;
+    padding: 8px;
+    font-size: 12px;
+}
+
+.btn-add-cart:hover {
+    background-color: #1c6aa3;
+    color: white;
+}
+
+/* --- 7. DROPDOWN MENU --- */
+.dropdown-menu {
+    border: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    margin-top: 10px !important;
+}
+
+.dropdown-item {
+    font-size: 14px;
+    padding: 8px 20px;
+}
+
+.dropdown-item:active {
+    background-color: #fed700;
+    color: #000;
+}
